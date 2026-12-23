@@ -38,6 +38,8 @@ services:
     depends_on:
       "sapphire-localnet":
         condition: service_healthy
+    volumes:
+      - ${ROFL_APPD_VOLUME:-/run/rofl-appd.sock}:/run/rofl-appd.sock
 
   frontend:
     build:
