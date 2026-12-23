@@ -7,7 +7,7 @@ TDX.
 
 ![screenshot](./screenshot.png)
 
-[live-demo]: https://playground.oasis.io/demo-rofl-chatbot
+[live-demo]: https://demos.oasis.io/demo-rofl-chatbot
 
 ## Features
 
@@ -164,7 +164,7 @@ Don't forget to update `compose.yaml` accordingly.
    Oasis node and restart it.
 
 8. `cd frontend; yarn; yarn build` and copy the content of `dist` folder to the
-   root of your web server (e.g. `playground.oasis.io/demo-rofl-chatbot`).
+   root of your web server (e.g. `demos.oasis.io/demo-rofl-chatbot`).
 
 [Oasis node]: https://docs.oasis.io/node/run-your-node/paratime-client-node#configuring-tee-paratime-client-node
 
